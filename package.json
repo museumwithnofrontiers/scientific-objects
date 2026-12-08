@@ -15,7 +15,7 @@
     "namespace": "scientificObjects"
   },
   "dependencies": {
-    "@museumwnf/scientific-objects-data": "^1.0.32",
+    "@museumwnf/scientific-objects-data": "^1.0.33",
     "@museumwnf/viewer-core": "^4.0.0",
     "@museumwnf/viewer-i18n": "^7.2.1",
     "@museumwnf/viewer-layout": "^3.104.0",
